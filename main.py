@@ -4,6 +4,7 @@ v3 evolves v2 with incremental patches only: the lesson is tied to
 that night so it reads earned, the turn separates the money from the
 friend so the mistake reads survivable, and the closing command
 becomes permission so the letter ends warm instead of instructing.
+614 characters, inside the 1-700 gate; output is byte-deterministic.
 """
 
 import os
